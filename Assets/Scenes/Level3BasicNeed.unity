@@ -1049,11 +1049,11 @@ PrefabInstance:
     - target: {fileID: 1544650614272011792, guid: 88097b566ad1fdd489d7ee77465b57aa, type: 3}
       propertyPath: _platform4
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1716651738}
     - target: {fileID: 1544650614272011792, guid: 88097b566ad1fdd489d7ee77465b57aa, type: 3}
       propertyPath: _platform5
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1716651738}
     - target: {fileID: 1544650614272011795, guid: 88097b566ad1fdd489d7ee77465b57aa, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
