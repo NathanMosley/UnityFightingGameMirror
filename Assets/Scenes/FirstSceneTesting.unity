@@ -944,6 +944,10 @@ PrefabInstance:
       propertyPath: _platform5
       value: 
       objectReference: {fileID: 2124924774}
+    - target: {fileID: 8441605552328620286, guid: e8ca21391225b50468fae38abe50e806, type: 3}
+      propertyPath: m_Actions
+      value: 
+      objectReference: {fileID: -944628639613478452, guid: 5cf6f768c6569e745883cf08f9208ef2, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1582,6 +1586,14 @@ PrefabInstance:
     - target: {fileID: 1544650614272011804, guid: e8ca21391225b50468fae38abe50e806, type: 3}
       propertyPath: m_Name
       value: Player ControllerBetterControls (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3769082553828715862, guid: e8ca21391225b50468fae38abe50e806, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7144697374548603833, guid: e8ca21391225b50468fae38abe50e806, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8199466705530402542, guid: e8ca21391225b50468fae38abe50e806, type: 3}
       propertyPath: main

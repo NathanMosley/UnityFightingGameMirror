@@ -25,6 +25,15 @@
                     "initialStateCheck": true
                 },
                 {
+                    "name": "Special",
+                    "type": "Value",
+                    "id": "ba2240c8-3dfd-4b3f-a80c-9f546141eb4c",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
                     "name": "Drop",
                     "type": "Value",
                     "id": "8d844c85-899e-43a2-b94b-075bbdff8f45",
@@ -88,7 +97,7 @@
                     "initialStateCheck": true
                 },
                 {
-                    "name": "Special",
+                    "name": "Specialv1",
                     "type": "Value",
                     "id": "147b950a-0ef2-41c8-b7db-bcbd8a0a0d4f",
                     "expectedControlType": "",
@@ -204,7 +213,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": ";WASD",
-                    "action": "Special",
+                    "action": "Specialv1",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -215,7 +224,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": ";Gamepad",
-                    "action": "Special",
+                    "action": "Specialv1",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -226,7 +235,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": ";Arrows",
-                    "action": "Special",
+                    "action": "Specialv1",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -260,6 +269,39 @@
                     "processors": "",
                     "groups": "Gamepad",
                     "action": "Jump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "2e1204d7-c735-45c1-a741-6cbc6c0fec7d",
+                    "path": "<Keyboard>/z",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "WASD",
+                    "action": "Special",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "fc5ed0c9-ba5b-4181-b6fd-ad5cc5fe2c35",
+                    "path": "<Keyboard>/semicolon",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Arrows",
+                    "action": "Special",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "abafc2b1-8a76-4fba-bde0-61ce6d03757c",
+                    "path": "<Gamepad>/buttonSouth",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Gamepad",
+                    "action": "Special",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
